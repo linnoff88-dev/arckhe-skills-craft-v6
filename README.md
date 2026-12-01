@@ -1,8 +1,8 @@
 ï»¿# Skills v6 ê¢â¬â Ensine uma vez, o Claude repete do seu jeito
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -23,6 +23,6 @@ ManutenêÂ§êÂ£o: edite `aulas/aula-N.html`, rode `python3 ~/.claude/ski
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
