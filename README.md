@@ -6,12 +6,12 @@ Curso gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-skills-cra
 
 **Abrir o curso:** https://linnoff88-dev.github.io/arckhe-skills-craft-v6/
 
-Versão técnica e mais longa: [Criando Agent Skills](https://linnoff88-dev.github.io/arckhe-skills-craft-v6/skills-craft/).
+Versão técnica e mais longa: [Criando Agent Skills](https://linnoff88-dev.github.io/arckhe-skills-craft-v6/).
 
 Manutenção: edite `aulas/aula-N.html`, rode `python3 ~/.claude/skills/formato-curso-v6/scripts/montar-curso.py .` e audite com `auditar-curso.cjs` (todas ≥9/10) e `testar-motor.cjs`. Depois de montar, traduza com `traduzir-curso.py . en es`.
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha deste curso](https://linnoff88-dev.github.io/arckhe-skills-craft-v6/cursos/320-skills-v6-ensine-uma-vez-o-claude-repete-do-seu-jeito/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-skills-craft-v6/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-skills-craft-v6/cursos/)
+- [Ficha deste curso](https://linnoff88-dev.github.io/arckhe-skills-craft-v6/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-skills-craft-v6/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-skills-craft-v6/)
