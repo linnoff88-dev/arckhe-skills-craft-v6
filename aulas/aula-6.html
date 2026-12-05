@@ -1,150 +1,36 @@
-<style>
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-</style>
-<section class="view" id="v-aula-6" data-aula="6" data-tempo="14min">
-<div class="aula">
-<header class="a-hero">
-  <p class="kicker">Aula 6 de 8</p>
-  <h1>Envie e ligue a <em>sua skill</em></h1>
-  <figure class="cena"><img src="https://linnoff88-dev.github.io/arckhe-skills-craft-v6/aulas/" width="1280" height="720" alt="A dona de um pet shop entrega um envelope fechado por cima do balcêo da loja, com o notebook aberto ao lado e uma caixa de transporte de gato no chêo."></figure>
-  <p class="promise">Você consegue enviar o ZIP, ligar a skill e ver o Claude usá-la num pedido seu.</p>
-  <p class="why">O arquivo pronto parado na pasta Documentos nêo ajuda ninguém. Sêo poucos cliques até ele entrar na lista do app. Depois, um pedido comum mostra se a skill está trabalhando.</p>
-  <div class="em1min">
-    <p class="k">Em 1 minuto</p>
-    <ol>
-      <li>Personalizar › Skills › <b>+</b> › Criar skill › Enviar uma skill.</li>
-      <li>A skill entra na lista com a chave ligada. Só você a vê.</li>
-      <li>Teste com um pedido comum e confira o <b>raciocínio</b>.</li>
-    </ol>
-  </div>
-</header>
-
-<section class="step" data-kind="tarefa">
-  <h2><span class="n">1</span>Quatro passos até a lista</h2>
-  <p>A sua <span class="gterm" data-def="uma pasta com instruções escritas por você, que o Claude guarda e abre sozinho quando o pedido combina. Funciona como uma receita: você escreve uma vez e ele segue sempre.">skill</span> entra pelo mesmo lugar onde você viu as prontas na aula 3. Nêo fez a aula 3? Antes de tudo, clique no seu nome no rodapé do menu lateral, entre em Configurações › Capacidades e ligue a chave "Execuçêo de código e criaçêo de arquivos".</p>
-  <p>Tenha em mêos o <span class="gterm" data-def="um arquivo que guarda uma pasta inteira compactada, com tudo o que tem dentro. É assim que a skill viaja até o app do Claude.">arquivo ZIP</span> da aula 5. Se ele ainda está na pasta de arquivos baixados, arraste para Documentos. Pulou a aula 5? Use o <a href="https://linnoff88-dev.github.io/arckhe-skills-craft-v6/aulas/" download>ZIP de exemplo da Débora</a> para treinar o envio.</p>
-  <p data-ex="dona de pet shop">A Débora fez o envio no computador da loja, entre um banho e outro. Levou menos de dois minutos.</p>
-  <figure class="largo">
-    <div class="janela">
-      <div class="tela-top"><i></i><i></i><i></i><span>Claude · Personalizar › Skills</span></div>
-      <div class="janela-body">
-        <div class="item botao"><span class="pin">1</span> +</div>
-        <div class="item doc dentro"><span class="pin">2</span> Criar skill</div>
-        <div class="item doc dentro"><span class="pin">3</span> Enviar uma skill</div>
-        <div class="item pasta dentro"><span class="pin">4</span> Documentos › orcamento-banho-tosa.zip</div>
-      </div>
-    </div>
-    <ol class="passos">
-      <li><span class="pin">1</span><span>Em Personalizar › Skills, clique no botêo +.</span></li>
-      <li><span class="pin">2</span><span>Escolha Criar skill (em inglês, Create skill).</span></li>
-      <li><span class="pin">3</span><span>Escolha Enviar uma skill e procure o arquivo no computador.</span></li>
-      <li><span class="pin">4</span><span>Selecione o ZIP na pasta Documentos e confirme.</span></li>
-    </ol>
-    <figcaption>Os nomes dos botões podem mudar entre versões do app. O caminho começa sempre em Personalizar › Skills.</figcaption>
-  </figure>
-</section>
-
-<section class="step" data-kind="tarefa">
-  <h2><span class="n">2</span>Confira se ela entrou</h2>
-  <p>Deu certo quando a skill aparece na lista com o nome e a <span class="gterm" data-def="a frase curta no topo de uma skill que diz o que ela faz e quando usar. Junto com o nome, é só o que o Claude lê antes de decidir se abre a skill.">descriçêo</span> dela, e a chave ligada. Só você a vê. Em conta de empresa, outras pessoas só a recebem se você compartilhar.</p>
-  <p>O erro mais comum no envio é o arquivo errado: um ZIP sem o SKILL.md dentro, ou o próprio SKILL.md solto.</p>
-  <p data-ex="advogado">O Raul errou na primeira vez. Veja os dois cartões.</p>
-  <figure class="largo">
-    <div class="lado">
-      <div class="antes"><span class="rot">Arquivo errado</span><p><b>Enviou:</b> o modelo-parecer.docx, que estava ao lado do ZIP na pasta.</p><p><b>Resultado:</b> o app recusou, avisando que falta o SKILL.md.</p></div>
-      <div class="depois"><span class="rot">Arquivo certo</span><p><b>Enviou:</b> parecer-trabalhista.zip, que a conversa da aula 5 entregou.</p><p><b>Resultado:</b> a skill apareceu na lista, com a descriçêo dele e a chave ligada.</p></div>
-    </div>
-    <figcaption>Na dúvida, envie o arquivo que termina em .zip e tem o nome da skill.</figcaption>
-  </figure>
-</section>
-
-<section class="step" data-kind="tarefa">
-  <h2><span class="n">3</span>Faça um pedido comum e confira</h2>
-  <p>Agora nêo chame a skill pelo nome. Faça o pedido como faria num dia de trabalho. Se a descriçêo está boa, o Claude reconhece a tarefa e abre a skill sozinho.</p>
-  <p>Depois, abra o <span class="gterm" data-def="o bloco recolhido que aparece logo acima da resposta, com os passos que o Claude seguiu. Toque nele para abrir: quando uma skill entra, o nome dela ou o arquivo SKILL.md aparece ali.">raciocínio</span>: ele fica recolhido numa linha logo acima da resposta. Toque nele e procure o nome da skill.</p>
-  <p>Há uma segunda prova, sem abrir nada: a resposta usa algo que só a skill tem, como o preço da sua tabela. Se o bloco nêo aparecer, pergunte na conversa: "você usou alguma skill nesta resposta? Qual?".</p>
-  <p data-ex="dona de pet shop">A Débora colou a mensagem de um cliente novo, sem dizer mais nada.</p>
-  <figure class="largo">
-    <div class="tela">
-      <div class="tela-top"><i></i><i></i><i></i><span>Claude</span></div>
-      <div class="tela-body">
-        <p class="msg eu"><span class="quem">Você</span>Responde esse cliente: "oi, quanto fica banho no meu labrador?"</p>
-        <p class="msg ia"><span class="quem">Raciocínio (aberto)</span>É um pedido de orçamento de banho. Lendo a skill orcamento-banho-tosa…</p>
-        <p class="msg ia ok"><span class="quem">Claude</span>Oi! Labrador é porte grande: o banho fica R$ 90. Quer agendar? Me diga o melhor dia.</p>
-      </div>
-      <p class="tela-nota bom">O preço veio da tabela da skill (porte grande: banho R$ 90), e o fechamento com pergunta veio das instruções dela.</p>
-    </div>
-  </figure>
-  <div class="calma"><p><span class="k">Se travou aqui, é normal</span>Às vezes a skill nêo entra no primeiro pedido. Confira nesta ordem: a chave dela está ligada; a descriçêo fala do que você pediu. Para testar, peça explícito: "use a minha skill orcamento-banho-tosa". Se assim funcionar, o ajuste é na descriçêo, assunto da aula 8.</p></div>
-</section>
-
-<section class="practice" data-mode="tarefa">
-  <p class="pk">Pratique agora <span class="pcount">0/3</span></p>
-  <h3 class="ph">Envie, ligue e teste a sua skill</h3>
-  <p class="pgoal">Pronto quando o raciocínio citar a sua skill, ou a resposta usar algo que só ela tem, num pedido em que você nêo disse o nome dela. Cerca de 8 minutos, no computador.</p>
-  <p class="psafe">A skill fica só na sua conta. Para desfazer, desligue a chave dela, ou abra a skill, clique nos três pontinhos (…) e escolha Excluir. Se o envio der erro, veja o cartêo Arquivo errado no passo 2.</p>
-  <div class="pcodewrap"><button class="pcopy" type="button">copiar</button><pre class="pcode">&lt;um pedido comum da sua tarefa, escrito como você sempre escreve, sem citar a skill&gt;</pre></div>
-  <details class="mais"><summary>Veja o pedido de teste do Raul</summary>
-    <p>"Preciso do parecer do caso da Marta: demitida sem justa causa depois de oito anos, sem receber as férias vencidas. Documentos colados abaixo." O raciocínio citou a skill parecer-trabalhista, e o texto veio nas cinco partes do escritório.</p>
-  </details>
-  <ol class="psteps">
-    <li><label><input type="checkbox" data-ptask="1"> <span>Em Personalizar › Skills, clique em + › Criar skill › Enviar uma skill e escolha o seu ZIP.</span></label></li>
-    <li><label><input type="checkbox" data-ptask="2"> <span>Confira na lista: o nome, a descriçêo e a chave ligada.</span></label></li>
-    <li><label><input type="checkbox" data-ptask="3"> <span>Numa conversa nova, faça o pedido sem citar a skill. Abra o raciocínio e procure o nome dela.</span></label></li>
-  </ol>
-  <p class="pdone">Você acabou de colocar a sua própria skill para trabalhar no Claude.</p>
-</section>
-
-<div class="fecho">
-  <div class="cola">
-    <p class="k">Cola da aula</p>
-    <h3>Enviar e ligar</h3>
-    <ol>
-      <li><span><b>O caminho</b>Personalizar › Skills › + › Criar skill › Enviar uma skill.</span></li>
-      <li><span><b>O arquivo</b>o ZIP com o nome da skill, nunca o SKILL.md solto.</span></li>
-      <li><span><b>O teste</b>pedido comum, sem o nome da skill, e o raciocínio aberto.</span></li>
-    </ol>
-  </div>
-  <div class="next-action">
-    <p class="nak">Seu próximo passo</p>
-    <p class="na-win">Você já tem uma skill sua ligada e funcionando no Claude.</p>
-    <p class="na-action">Na próxima vez que a tarefa aparecer de verdade, deixe a skill fazer e anote uma coisa que saiu boa e uma que você teve de corrigir.</p>
-    <p class="na-hook">Na próxima aula: funcionou uma vez. Você vai descobrir se funciona sempre, e se é melhor do que sem ela.</p>
-  </div>
-</div>
-<nav class="lnav"><a href="#aula-5">← aula anterior</a><a class="next" href="#aula-7">próxima aula →</a></nav>
-<p class="aula-pe">Aula 6 · Skills v6 · ARCKHÉ AI</p>
-</div>
-<script type="application/json" id="cards-6">
-[
-  {"front":"O app recusou o seu envio dizendo que falta o SKILL.md. O que você provavelmente enviou?","back":"Um arquivo que nêo é o ZIP da skill, como um documento solto. Envie o .zip com o nome da skill, que traz o SKILL.md dentro."},
-  {"front":"Por que testar com um pedido comum, sem citar o nome da skill?","back":"Porque no dia a dia você nêo vai citar. O teste mostra se a descriçêo basta para o Claude reconhecer a tarefa sozinho."},
-  {"front":"Pedindo explícito a skill funciona, mas sem o nome ela nêo entra. Onde está o problema?","back":"Na descriçêo: ela nêo fala do jeito que você pede. O conteúdo está bom, falta a etiqueta certa."}
-]
-</script>
-</section>
+<style>@media (max-width:768px){body{font-size:15px}.container,.maxw,.wrap{padding:0 1rem}h1{font-size:1.8rem}h2{font-size:1.4rem}h3{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.menu,.nav{flex-wrap:wrap}.btn,.cta{width:100%;text-align:center}.banner,.hero{padding:2rem 1rem}table{display:block;overflow-x:auto}pre{font-size:.8rem;overflow-x:auto}img,video{max-width:100%;height:auto}}@media (max-width:480px){body{font-size:14px}h1{font-size:1.5rem}h2{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.btn,.cta{padding:.7rem 1rem}}@media (min-width:1200px){.container,.wrap{max-width:1100px;margin:0 auto}}/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> <section class="view" id="v-aula-6" data-aula="6" data-tempo="14min"> <div class="aula"> <header class="a-hero"> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <p class="kicker">Aula 6 de 8</p> <h1>Envie e ligue a <em>sua skill</em></h1> <figure class="cena"><img src="https://linnoff88-dev.github.io/arckhe-skills-craft-v6/aulas/" width="1280" height="720" alt="A dona de um pet shop entrega um envelope fechado por cima do balcão da loja, com o notebook aberto ao lado e uma caixa de transporte de gato no chão."></figure> <p class="promise">Você consegue enviar o ZIP, ligar a skill e ver o Claude usá-la num pedido seu.</p> <p class="why">O arquivo pronto parado na pasta Documentos não ajuda ninguém. São poucos cliques até ele entrar na lista do app. Depois, um pedido comum mostra se a skill está trabalhando.</p> <div class="em1min"> <p class="k">Em 1 minuto</p> <ol> <li>Personalizar › Skills › <b>+</b> › Criar skill › Enviar uma skill.</li> <li>A skill entra na lista com a chave ligada. Só você a vê.</li> <li>Teste com um pedido comum e confira o <b>raciocínio</b>.</li> </ol> </div> </header> <section class="step" data-kind="tarefa"> <h2><span class="n">1</span>Quatro passos até a lista</h2> <p>A sua <span class="gterm" data-def="uma pasta com instruções escritas por você, que o Claude guarda e abre sozinho quando o pedido combina. Funciona como uma receita: você escreve uma vez e ele segue sempre.">skill</span> entra pelo mesmo lugar onde você viu as prontas na aula 3. Não fez a aula 3? Antes de tudo, clique no seu nome no rodapé do menu lateral, entre em Configurações › Capacidades e ligue a chave "Execução de código e criação de arquivos".</p> <p>Tenha em mãos o <span class="gterm" data-def="um arquivo que guarda uma pasta inteira compactada, com tudo o que tem dentro. É assim que a skill viaja até o app do Claude.">arquivo ZIP</span> da aula 5. Se ele ainda está na pasta de arquivos baixados, arraste para Documentos. Pulou a aula 5? Use o <a href="https://linnoff88-dev.github.io/arckhe-skills-craft-v6/aulas/" download>ZIP de exemplo da Débora</a> para treinar o envio.</p> <p data-ex="dona de pet shop">A Débora fez o envio no computador da loja, entre um banho e outro. Levou menos de dois minutos.</p> <figure class="largo"> <div class="janela"> <div class="tela-top"><i></i><i></i><i></i><span>Claude · Personalizar › Skills</span></div> <div class="janela-body"> <div class="item botao"><span class="pin">1</span> +</div> <div class="item doc dentro"><span class="pin">2</span> Criar skill</div> <div class="item doc dentro"><span class="pin">3</span> Enviar uma skill</div> <div class="item pasta dentro"><span class="pin">4</span> Documentos › orcamento-banho-tosa.zip</div> </div> </div> <ol class="passos"> <li><span class="pin">1</span><span>Em Personalizar › Skills, clique no botão +.</span></li> <li><span class="pin">2</span><span>Escolha Criar skill (em inglês, Create skill).</span></li> <li><span class="pin">3</span><span>Escolha Enviar uma skill e procure o arquivo no computador.</span></li> <li><span class="pin">4</span><span>Selecione o ZIP na pasta Documentos e confirme.</span></li> </ol> <figcaption>Os nomes dos botões podem mudar entre versões do app. O caminho começa sempre em Personalizar › Skills.</figcaption> </figure> </section> <section class="step" data-kind="tarefa"> <h2><span class="n">2</span>Confira se ela entrou</h2> <p>Deu certo quando a skill aparece na lista com o nome e a <span class="gterm" data-def="a frase curta no topo de uma skill que diz o que ela faz e quando usar. Junto com o nome, é só o que o Claude lê antes de decidir se abre a skill.">descrição</span> dela, e a chave ligada. Só você a vê. Em conta de empresa, outras pessoas só a recebem se você compartilhar.</p> <p>O erro mais comum no envio é o arquivo errado: um ZIP sem o SKILL.md dentro, ou o próprio SKILL.md solto.</p> <p data-ex="advogado">O Raul errou na primeira vez. Veja os dois cartões.</p> <figure class="largo"> <div class="lado"> <div class="antes"><span class="rot">Arquivo errado</span><p><b>Enviou:</b> o modelo-parecer.docx, que estava ao lado do ZIP na pasta.</p><p><b>Resultado:</b> o app recusou, avisando que falta o SKILL.md.</p></div> <div class="depois"><span class="rot">Arquivo certo</span><p><b>Enviou:</b> parecer-trabalhista.zip, que a conversa da aula 5 entregou.</p><p><b>Resultado:</b> a skill apareceu na lista, com a descrição dele e a chave ligada.</p></div> </div> <figcaption>Na dúvida, envie o arquivo que termina em .zip e tem o nome da skill.</figcaption> </figure> </section> <section class="step" data-kind="tarefa"> <h2><span class="n">3</span>Faça um pedido comum e confira</h2> <p>Agora não chame a skill pelo nome. Faça o pedido como faria num dia de trabalho. Se a descrição está boa, o Claude reconhece a tarefa e abre a skill sozinho.</p> <p>Depois, abra o <span class="gterm" data-def="o bloco recolhido que aparece logo acima da resposta, com os passos que o Claude seguiu. Toque nele para abrir: quando uma skill entra, o nome dela ou o arquivo SKILL.md aparece ali.">raciocínio</span>: ele fica recolhido numa linha logo acima da resposta. Toque nele e procure o nome da skill.</p> <p>Há uma segunda prova, sem abrir nada: a resposta usa algo que só a skill tem, como o preço da sua tabela. Se o bloco não aparecer, pergunte na conversa: "você usou alguma skill nesta resposta? Qual?".</p> <p data-ex="dona de pet shop">A Débora colou a mensagem de um cliente novo, sem dizer mais nada.</p> <figure class="largo"> <div class="tela"> <div class="tela-top"><i></i><i></i><i></i><span>Claude</span></div> <div class="tela-body"> <p class="msg eu"><span class="quem">Você</span>Responde esse cliente: "oi, quanto fica banho no meu labrador?"</p> <p class="msg ia"><span class="quem">Raciocínio (aberto)</span>É um pedido de orçamento de banho. Lendo a skill orcamento-banho-tosa…</p> <p class="msg ia ok"><span class="quem">Claude</span>Oi! Labrador é porte grande: o banho fica R$ 90. Quer agendar? Me diga o melhor dia.</p> </div> <p class="tela-nota bom">O preço veio da tabela da skill (porte grande: banho R$ 90), e o fechamento com pergunta veio das instruções dela.</p> </div> </figure> <div class="calma"><p><span class="k">Se travou aqui, é normal</span>Às vezes a skill não entra no primeiro pedido. Confira nesta ordem: a chave dela está ligada; a descrição fala do que você pediu. Para testar, peça explícito: "use a minha skill orcamento-banho-tosa". Se assim funcionar, o ajuste é na descrição, assunto da aula 8.</p></div> </section> <section class="practice" data-mode="tarefa"> <p class="pk">Pratique agora <span class="pcount">0/3</span></p> <h3 class="ph">Envie, ligue e teste a sua skill</h3> <p class="pgoal">Pronto quando o raciocínio citar a sua skill, ou a resposta usar algo que só ela tem, num pedido em que você não disse o nome dela. Cerca de 8 minutos, no computador.</p> <p class="psafe">A skill fica só na sua conta. Para desfazer, desligue a chave dela, ou abra a skill, clique nos três pontinhos (…) e escolha Excluir. Se o envio der erro, veja o cartão Arquivo errado no passo 2.</p> <div class="pcodewrap"><button class="pcopy" type="button">copiar</button><pre class="pcode">&lt;um pedido comum da sua tarefa, escrito como você sempre escreve, sem citar a skill&gt;</pre></div> <details class="mais"><summary>Veja o pedido de teste do Raul</summary> <p>"Preciso do parecer do caso da Marta: demitida sem justa causa depois de oito anos, sem receber as férias vencidas. Documentos colados abaixo." O raciocínio citou a skill parecer-trabalhista, e o texto veio nas cinco partes do escritório.</p> </details> <ol class="psteps"> <li><label><input type="checkbox" data-ptask="1"> <span>Em Personalizar › Skills, clique em + › Criar skill › Enviar uma skill e escolha o seu ZIP.</span></label></li> <li><label><input type="checkbox" data-ptask="2"> <span>Confira na lista: o nome, a descrição e a chave ligada.</span></label></li> <li><label><input type="checkbox" data-ptask="3"> <span>Numa conversa nova, faça o pedido sem citar a skill. Abra o raciocínio e procure o nome dela.</span></label></li> </ol> <p class="pdone">Você acabou de colocar a sua própria skill para trabalhar no Claude.</p> </section> <div class="fecho"> <div class="cola"> <p class="k">Cola da aula</p> <h3>Enviar e ligar</h3> <ol> <li><span><b>O caminho</b>Personalizar › Skills › + › Criar skill › Enviar uma skill.</span></li> <li><span><b>O arquivo</b>o ZIP com o nome da skill, nunca o SKILL.md solto.</span></li> <li><span><b>O teste</b>pedido comum, sem o nome da skill, e o raciocínio aberto.</span></li> </ol> </div> <div class="next-action"> <p class="nak">Seu próximo passo</p> <p class="na-win">Você já tem uma skill sua ligada e funcionando no Claude.</p> <p class="na-action">Na próxima vez que a tarefa aparecer de verdade, deixe a skill fazer e anote uma coisa que saiu boa e uma que você teve de corrigir.</p> <p class="na-hook">Na próxima aula: funcionou uma vez. Você vai descobrir se funciona sempre, e se é melhor do que sem ela.</p> </div> </div> <nav class="lnav"><a href="#aula-5">← aula anterior</a><a class="next" href="#aula-7">próxima aula →</a></nav> <p class="aula-pe">Aula 6 · Skills v6 · ARCKHÉ AI</p> </div> <script type="application/json" id="cards-6"> [
+  {"front":"O app recusou o seu envio dizendo que falta o SKILL.md. O que você provavelmente enviou?","back":"Um arquivo que não é o ZIP da skill, como um documento solto. Envie o .zip com o nome da skill, que traz o SKILL.md dentro."},
+  {"front":"Por que testar com um pedido comum, sem citar o nome da skill?","back":"Porque no dia a dia você não vai citar. O teste mostra se a descrição basta para o Claude reconhecer a tarefa sozinho."},
+  {"front":"Pedindo explícito a skill funciona, mas sem o nome ela não entra. Onde está o problema?","back":"Na descrição: ela não fala do jeito que você pede. O conteúdo está bom, falta a etiqueta certa."}
+] </script> </section> 
